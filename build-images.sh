@@ -19,7 +19,7 @@ reponame="grist"
 corepack_version=0.36.0
 # Upstream Grist image, see https://github.com/gristlabs/grist-core/releases
 # renovate: datasource=docker depName=docker.io/gristlabs/grist
-grist_image="gristlabs/grist:1.7.22"
+grist_image="docker.io/gristlabs/grist:1.7.22"
 # Create a new empty container image
 container=$(buildah from scratch)
 
